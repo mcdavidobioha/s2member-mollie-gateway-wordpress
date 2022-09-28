@@ -1,0 +1,17 @@
+{
+    "name": "sunday/mollie-payment",
+    "description": "mollie payment gateway for s2member plugin",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "classmap": ["includes/classes", "vendor/mollieSDK"],
+        "psr-4": {
+            "MolliePayment\\classes\\": "includes/classes",
+            "MolliePayment\\mollieSDK\\": "vendor/mollieSDK"
+        }
+    },
+    "minimum-stability": "stable",
+    "require": {
+        "mollie/mollie-api-php": "^2.0"
+    }
+}
